@@ -20,14 +20,9 @@
     "price_max": 0,
     "currency": "USD",
     "fit_reason": "A free weekly group run in Harlem with pacers for every pace - a standing Monday-night habit that costs nothing.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
+    "verified_at": "2026-11-09T00:04:00-05:00",
     "top_pick": true,
     "occurrences": [
-      {
-        "source_key": "harlem-run-monday-night-2026-11-02",
-        "starts_at": "2026-11-02T18:45:00-05:00",
-        "ends_at": "2026-11-02T20:30:00-05:00"
-      },
       {
         "source_key": "harlem-run-monday-night-2026-11-09",
         "starts_at": "2026-11-09T18:45:00-05:00",
@@ -47,6 +42,11 @@
         "source_key": "harlem-run-monday-night-2026-11-30",
         "starts_at": "2026-11-30T18:45:00-05:00",
         "ends_at": "2026-11-30T20:30:00-05:00"
+      },
+      {
+        "source_key": "harlem-run-monday-night-2026-12-07",
+        "starts_at": "2026-12-07T18:45:00-05:00",
+        "ends_at": "2026-12-07T20:30:00-05:00"
       }
     ]
   },
@@ -72,19 +72,9 @@
     "price_max": 0,
     "currency": "USD",
     "fit_reason": "A free recurring outdoor fitness class in Manhattan with stairs, walking, and stretching for all levels.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
+    "verified_at": "2026-11-09T00:04:00-05:00",
     "top_pick": false,
     "occurrences": [
-      {
-        "source_key": "fort-tryon-forest-fitness-2026-11-03",
-        "starts_at": "2026-11-03T07:30:00-05:00",
-        "ends_at": "2026-11-03T08:30:00-05:00"
-      },
-      {
-        "source_key": "fort-tryon-forest-fitness-2026-11-05",
-        "starts_at": "2026-11-05T07:30:00-05:00",
-        "ends_at": "2026-11-05T08:30:00-05:00"
-      },
       {
         "source_key": "fort-tryon-forest-fitness-2026-11-10",
         "starts_at": "2026-11-10T07:30:00-05:00",
@@ -109,38 +99,75 @@
         "source_key": "fort-tryon-forest-fitness-2026-11-24",
         "starts_at": "2026-11-24T07:30:00-05:00",
         "ends_at": "2026-11-24T08:30:00-05:00"
+      },
+      {
+        "source_key": "fort-tryon-forest-fitness-2026-12-01",
+        "starts_at": "2026-12-01T07:30:00-05:00",
+        "ends_at": "2026-12-01T08:30:00-05:00"
+      },
+      {
+        "source_key": "fort-tryon-forest-fitness-2026-12-03",
+        "starts_at": "2026-12-03T07:30:00-05:00",
+        "ends_at": "2026-12-03T08:30:00-05:00"
       }
     ]
   },
   {
-    "title": "How AI Civics Can Build Public Power Over Tech With Data & Society",
-    "description": "A free panel at the Stavros Niarchos Foundation Library with Meg Young, Khari Johnson, Sareeta Amrute, Hannah Sassaman, and Justin Hendrix on building a more democratic vision of public-interest technology through AI civics. In person on the 7th floor and livestreamed.",
-    "category": "tech",
+    "title": "Total Body Fitness at St. John's Recreation Center",
+    "description": "A free, low-impact full-body Shape Up NYC workout with cardio, strength, and balance exercises, led by instructor Fiona Adams in the St. John's Recreation Center gymnasium. Registration required.",
+    "category": "fitness",
     "tags": [
       "free",
-      "AI",
-      "technology",
-      "panel",
-      "library",
-      "Midtown"
+      "fitness",
+      "Shape Up NYC",
+      "recreation center",
+      "Brooklyn"
     ],
-    "venue": "Stavros Niarchos Foundation Library (SNFL), 7th Floor Event Center",
-    "neighborhood": "Midtown",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/06/how-ai-civics-can-build-public-power-over-tech-data-society",
+    "venue": "St. John's Recreation Center, Gymnasium, 1251 Prospect Place",
+    "neighborhood": "Crown Heights",
+    "borough": "Brooklyn",
+    "official_url": "https://www.nycgovparks.org/events/2026/11/12/total-body-fitness1",
     "image_url": "",
-    "price_label": "Free; ticketed registration",
+    "price_label": "Free; registration required",
     "price_min": 0,
     "price_max": 0,
     "currency": "USD",
-    "fit_reason": "A free expert panel on AI and public power - his AI interest, in person at the flagship Midtown library.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
+    "fit_reason": "A free indoor full-body workout class - a weatherproof fitness option as it gets colder.",
+    "verified_at": "2026-11-09T00:04:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nycparks-st-johns-total-body-fitness-2026-11-12",
+        "starts_at": "2026-11-12T08:00:00-05:00",
+        "ends_at": "2026-11-12T09:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Adult Manga Club",
+    "description": "Washington Heights Library's club for adult manga readers, whether longtime fans or brand new to manga. This month the group talks about the manga members want to read or have already read. Adults 18+.",
+    "category": "comics",
+    "tags": [
+      "manga",
+      "comics",
+      "free",
+      "library",
+      "Washington Heights"
+    ],
+    "venue": "Washington Heights Library",
+    "neighborhood": "Washington Heights",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/16/adult-manga-club",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "An adults-only manga club a short trip uptown from Harlem - easy to drop into on a Monday.",
+    "verified_at": "2026-11-09T00:04:00-05:00",
     "top_pick": true,
     "occurrences": [
       {
-        "source_key": "nypl-ai-civics-data-society-2026-11-06",
-        "starts_at": "2026-11-06T18:00:00-05:00",
-        "ends_at": "2026-11-06T19:00:00-05:00"
+        "source_key": "nypl-washington-heights-adult-manga-club-2026-11-16",
+        "starts_at": "2026-11-16T16:00:00-05:00",
+        "ends_at": "2026-11-16T17:00:00-05:00"
       }
     ]
   },
@@ -165,70 +192,12 @@
     "currency": "USD",
     "fit_reason": "An adults-only anime and manga club with screenings and a manga swap at the flagship Midtown library.",
     "verified_at": "2026-11-02T00:03:00-05:00",
-    "top_pick": true,
+    "top_pick": false,
     "occurrences": [
       {
         "source_key": "nypl-snfl-adult-animanga-club-2026-11-18",
         "starts_at": "2026-11-18T18:30:00-05:00",
         "ends_at": "2026-11-18T19:30:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "The Adult Graphic Novel Club",
-    "description": "Kingsbridge Library's twice-monthly adult club discussing graphic novels and manga, from standalone books to popular comic and manga series.",
-    "category": "comics",
-    "tags": [
-      "graphic novels",
-      "manga",
-      "comics",
-      "book club",
-      "library",
-      "Bronx"
-    ],
-    "venue": "Kingsbridge Library",
-    "neighborhood": "Kingsbridge",
-    "borough": "Bronx",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/04/adult-graphic-novel-club",
-    "image_url": "",
-    "currency": "USD",
-    "fit_reason": "A graphic novel and manga discussion group for adults - comics talk at a library branch a short ride north.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-kingsbridge-adult-graphic-novel-club-2026-11-04",
-        "starts_at": "2026-11-04T16:00:00-05:00",
-        "ends_at": "2026-11-04T17:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Board Game Wednesdays",
-    "description": "An adults-only board game session at the Stavros Niarchos Foundation Library's 1st Floor Corner Space, with Scrabble, Chess, Boggle, Bananagrams, Scattergories, and more. All levels welcome; come with a friend or on your own.",
-    "category": "gaming",
-    "tags": [
-      "board games",
-      "games",
-      "free",
-      "library",
-      "Midtown"
-    ],
-    "venue": "Stavros Niarchos Foundation Library (SNFL), 1st Floor Corner Space",
-    "neighborhood": "Midtown",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/04/board-game-wednesdays",
-    "image_url": "",
-    "price_label": "Registration recommended",
-    "currency": "USD",
-    "fit_reason": "A Wednesday-evening game night for adults at the Midtown flagship library - easy to reach after work.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-snfl-board-game-wednesdays-2026-11-04",
-        "starts_at": "2026-11-04T18:00:00-05:00",
-        "ends_at": "2026-11-04T20:00:00-05:00"
       }
     ]
   },
@@ -251,7 +220,7 @@
     "price_label": "No registration necessary",
     "currency": "USD",
     "fit_reason": "A drop-in adult tabletop night where he can bring his own games - no sign-up needed.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
+    "verified_at": "2026-11-09T00:04:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
@@ -290,6 +259,97 @@
     ]
   },
   {
+    "title": "Get Lit! November Book Club: Hernan Diaz with Musical Guest Tami Hart",
+    "description": "NYPL and WNYC's Get Lit! Book Club, hosted by Alison Stewart of WNYC's All of It. Alison talks with Hernan Diaz about his novel Ply, a far-future story about technology, selfhood, and a power-stealing orphan, followed by a musical performance from Tami Hart. Free; in-person and livestream tickets.",
+    "category": "books",
+    "tags": [
+      "free",
+      "books",
+      "fiction",
+      "author talk",
+      "live music",
+      "library",
+      "Midtown"
+    ],
+    "venue": "Stavros Niarchos Foundation Library (SNFL), Event Center",
+    "neighborhood": "Midtown",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/17/get-lit-november-book-club-hernan-diaz-musical-guest-tami-hart",
+    "image_url": "",
+    "price_label": "Free; ticketed registration",
+    "price_min": 0,
+    "price_max": 0,
+    "currency": "USD",
+    "fit_reason": "A free author talk on a speculative novel about technology, plus live music - fiction, sci-fi, and tech in one evening.",
+    "verified_at": "2026-11-09T00:04:00-05:00",
+    "top_pick": true,
+    "occurrences": [
+      {
+        "source_key": "nypl-get-lit-hernan-diaz-2026-11-17",
+        "starts_at": "2026-11-17T18:00:00-05:00",
+        "ends_at": "2026-11-17T19:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Adult Book Club: North Woods",
+    "description": "Seward Park Library's adult book club discussing Daniel Mason's novel North Woods. Copies can be checked out at the main circulation desk.",
+    "category": "books",
+    "tags": [
+      "book club",
+      "books",
+      "fiction",
+      "library",
+      "Lower East Side"
+    ],
+    "venue": "Seward Park Library",
+    "neighborhood": "Lower East Side",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/19/adult-book-club",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "A daytime fiction book club on an acclaimed recent literary novel.",
+    "verified_at": "2026-11-09T00:04:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-seward-park-adult-book-club-2026-11-19",
+        "starts_at": "2026-11-19T14:00:00-05:00",
+        "ends_at": "2026-11-19T15:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Read Around the World! A-Z Book Club: C is for the Congo",
+    "description": "An SNFL book club that reads a fiction book set in a new country each month, favoring books in translation by authors from that country. November's pick is Alain Mabanckou's Dealing With the Dead, translated from French by Helen Stevenson. In person in Room 405; walk-ins welcome, priority to registrants.",
+    "category": "books",
+    "tags": [
+      "book club",
+      "books",
+      "fiction",
+      "translation",
+      "library",
+      "Midtown"
+    ],
+    "venue": "Stavros Niarchos Foundation Library (SNFL), 4th Floor, Room 405",
+    "neighborhood": "Midtown",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/20/read-around-world-z-book-club",
+    "image_url": "",
+    "price_label": "Online registration",
+    "currency": "USD",
+    "fit_reason": "A spoiler-heavy fiction-in-translation club at the Midtown flagship - a new country every month.",
+    "verified_at": "2026-11-09T00:04:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-snfl-read-around-the-world-congo-2026-11-20",
+        "starts_at": "2026-11-20T16:30:00-05:00",
+        "ends_at": "2026-11-20T17:30:00-05:00"
+      }
+    ]
+  },
+  {
     "title": "Early Readers Book Club: Martyr!",
     "description": "Morrisania Library's monthly book club for adults, held in the Adult Space, discussing the major themes of each pick. November's book is Kaveh Akbar's novel Martyr!, with limited copies available for checkout at the branch and holds available online.",
     "category": "books",
@@ -314,64 +374,6 @@
         "source_key": "nypl-morrisania-early-readers-martyr-2026-11-24",
         "starts_at": "2026-11-24T17:00:00-05:00",
         "ends_at": "2026-11-24T18:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Literary Lovers Open Book Club",
-    "description": "An adult open book club at Parkchester Library with reading sprints and book discussions. All genres welcome: bring your own book or pick one from the collection.",
-    "category": "books",
-    "tags": [
-      "books",
-      "book club",
-      "reading",
-      "library",
-      "Bronx"
-    ],
-    "venue": "Parkchester Library",
-    "neighborhood": "Parkchester",
-    "borough": "Bronx",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/05/literary-lovers-open-book-club",
-    "image_url": "",
-    "price_label": "Online registration",
-    "currency": "USD",
-    "fit_reason": "A low-key, any-genre reading meetup - bring whatever sci-fi or fiction he is in the middle of.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-parkchester-literary-lovers-2026-11-05",
-        "starts_at": "2026-11-05T17:00:00-05:00",
-        "ends_at": "2026-11-05T18:30:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Mott Haven November Book Club: Bury Our Bones in the Midnight Soil",
-    "description": "Mott Haven Library's monthly adult book club, meeting over snacks and coffee. November and December cover V.E. Schwab's Bury Our Bones in the Midnight Soil; read the first half for this meeting. No registration required.",
-    "category": "books",
-    "tags": [
-      "books",
-      "book club",
-      "fantasy",
-      "library",
-      "Bronx"
-    ],
-    "venue": "Mott Haven Library",
-    "neighborhood": "Mott Haven",
-    "borough": "Bronx",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/02/november-book-club",
-    "image_url": "",
-    "price_label": "No registration required",
-    "currency": "USD",
-    "fit_reason": "A drop-in adult book club reading a V.E. Schwab fantasy novel - fiction, a short trip from Harlem.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-mott-haven-november-book-club-2026-11-02",
-        "starts_at": "2026-11-02T17:30:00-05:00",
-        "ends_at": "2026-11-02T18:30:00-05:00"
       }
     ]
   }

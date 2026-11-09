@@ -170,27 +170,6 @@
     ]
   },
   {
-    "title": "Drunk Dracula",
-    "classification": "off_broadway",
-    "venue": "The Ruby Theatre",
-    "neighborhood": "Theater District",
-    "official_url": "https://www.broadwaybox.com/shows/drunk-dracula/",
-    "verified_at": "2026-11-02T00:03:00-05:00",
-    "offers": [
-      {
-        "source_key": "broadwaybox-discount-code",
-        "label": "Select-performance discount code",
-        "price_label": "$48-$75.20 (reg. $59-$93) before fees",
-        "price_min": 48,
-        "price_max": 75.2,
-        "fees_included": null,
-        "restrictions": "Code DRUNKBROADWAYBOX; select performances September-November 2026; 21+ with government photo ID; all sales final; promotional pricing subject to availability.",
-        "eligible_until": "2026-11-07T23:59:59-05:00",
-        "official_url": "https://www.broadwaybox.com/shows/drunk-dracula/"
-      }
-    ]
-  },
-  {
     "title": "The Ask",
     "classification": "off_broadway",
     "venue": "Theater 555",
