@@ -20,14 +20,9 @@
     "price_max": 0,
     "currency": "USD",
     "fit_reason": "A free weekly group run in Harlem with pacers for every pace - a standing Monday-night habit that costs nothing.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": true,
     "occurrences": [
-      {
-        "source_key": "harlem-run-monday-night-2026-11-09",
-        "starts_at": "2026-11-09T18:45:00-05:00",
-        "ends_at": "2026-11-09T20:30:00-05:00"
-      },
       {
         "source_key": "harlem-run-monday-night-2026-11-16",
         "starts_at": "2026-11-16T18:45:00-05:00",
@@ -72,19 +67,9 @@
     "price_max": 0,
     "currency": "USD",
     "fit_reason": "A free recurring outdoor fitness class in Manhattan with stairs, walking, and stretching for all levels.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": false,
     "occurrences": [
-      {
-        "source_key": "fort-tryon-forest-fitness-2026-11-10",
-        "starts_at": "2026-11-10T07:30:00-05:00",
-        "ends_at": "2026-11-10T08:30:00-05:00"
-      },
-      {
-        "source_key": "fort-tryon-forest-fitness-2026-11-12",
-        "starts_at": "2026-11-12T07:30:00-05:00",
-        "ends_at": "2026-11-12T08:30:00-05:00"
-      },
       {
         "source_key": "fort-tryon-forest-fitness-2026-11-17",
         "starts_at": "2026-11-17T07:30:00-05:00",
@@ -113,37 +98,6 @@
     ]
   },
   {
-    "title": "Total Body Fitness at St. John's Recreation Center",
-    "description": "A free, low-impact full-body Shape Up NYC workout with cardio, strength, and balance exercises, led by instructor Fiona Adams in the St. John's Recreation Center gymnasium. Registration required.",
-    "category": "fitness",
-    "tags": [
-      "free",
-      "fitness",
-      "Shape Up NYC",
-      "recreation center",
-      "Brooklyn"
-    ],
-    "venue": "St. John's Recreation Center, Gymnasium, 1251 Prospect Place",
-    "neighborhood": "Crown Heights",
-    "borough": "Brooklyn",
-    "official_url": "https://www.nycgovparks.org/events/2026/11/12/total-body-fitness1",
-    "image_url": "",
-    "price_label": "Free; registration required",
-    "price_min": 0,
-    "price_max": 0,
-    "currency": "USD",
-    "fit_reason": "A free indoor full-body workout class - a weatherproof fitness option as it gets colder.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nycparks-st-johns-total-body-fitness-2026-11-12",
-        "starts_at": "2026-11-12T08:00:00-05:00",
-        "ends_at": "2026-11-12T09:00:00-05:00"
-      }
-    ]
-  },
-  {
     "title": "Adult Manga Club",
     "description": "Washington Heights Library's club for adult manga readers, whether longtime fans or brand new to manga. This month the group talks about the manga members want to read or have already read. Adults 18+.",
     "category": "comics",
@@ -161,8 +115,8 @@
     "image_url": "",
     "currency": "USD",
     "fit_reason": "An adults-only manga club a short trip uptown from Harlem - easy to drop into on a Monday.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
-    "top_pick": true,
+    "verified_at": "2026-11-16T00:01:00-05:00",
+    "top_pick": false,
     "occurrences": [
       {
         "source_key": "nypl-washington-heights-adult-manga-club-2026-11-16",
@@ -191,7 +145,7 @@
     "price_label": "Online registration",
     "currency": "USD",
     "fit_reason": "An adults-only anime and manga club with screenings and a manga swap at the flagship Midtown library.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
@@ -202,59 +156,90 @@
     ]
   },
   {
-    "title": "Game Night at Seward Park Library",
-    "description": "Two hours of tabletop games for adults 18+ in the Seward Park Library community room: bridge, mahjong, Scrabble, chess, or checkers, or bring your own tabletop games. In person only; no registration needed.",
-    "category": "gaming",
+    "title": "Sampling and Beatmaking with Ableton Live",
+    "description": "An in-person NYPL TechConnect class in the SNFL Mac Lab (Room 617): learn to make beats by sampling, chopping, and manipulating sounds with Ableton Live's Simpler sampler. Part of the studio40 media and production classes. Adults; online registration.",
+    "category": "tech",
     "tags": [
-      "board games",
-      "tabletop",
-      "games",
+      "music production",
+      "Ableton",
+      "maker",
+      "TechConnect",
+      "free",
       "library",
-      "Lower East Side"
+      "Midtown"
     ],
-    "venue": "Seward Park Library, Community Room",
-    "neighborhood": "Lower East Side",
+    "venue": "Stavros Niarchos Foundation Library (SNFL), Pasculano Learning Center, Mac Lab (617)",
+    "neighborhood": "Midtown",
     "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/10/game-night-seward-park-library",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/21/person-sampling-and-beatmaking-ableton-live",
     "image_url": "",
-    "price_label": "No registration necessary",
+    "price_label": "Online registration",
     "currency": "USD",
-    "fit_reason": "A drop-in adult tabletop night where he can bring his own games - no sign-up needed.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
-    "top_pick": false,
+    "fit_reason": "A hands-on maker class on electronic music production software - tech and making in one Saturday session.",
+    "verified_at": "2026-11-16T00:01:00-05:00",
+    "top_pick": true,
     "occurrences": [
       {
-        "source_key": "nypl-seward-park-game-night-2026-11-10",
-        "starts_at": "2026-11-10T17:30:00-05:00",
-        "ends_at": "2026-11-10T19:30:00-05:00"
+        "source_key": "nypl-snfl-ableton-beatmaking-2026-11-21",
+        "starts_at": "2026-11-21T11:00:00-05:00",
+        "ends_at": "2026-11-21T13:00:00-05:00"
       }
     ]
   },
   {
-    "title": "Game Day for Grownups!",
-    "description": "A Saturday afternoon of games and puzzles for adults at the Tompkins Square Library: jigsaws, board games including chess and mahjong, cards including bridge, crosswords, and more, with tea and snacks provided by the library.",
-    "category": "gaming",
+    "title": "Microsoft Excel for Beginners (Part 2 of 2)",
+    "description": "An in-person TechConnect workshop at Countee Cullen Library covering spreadsheet basics in Microsoft Excel: navigating sheets, entering data, basic formulas, and formatting. Part two of a two-part series; attending part one is not required.",
+    "category": "tech",
     "tags": [
-      "board games",
-      "puzzles",
-      "games",
+      "Excel",
+      "spreadsheets",
+      "TechConnect",
+      "free",
       "library",
-      "East Village"
+      "Harlem"
     ],
-    "venue": "Tompkins Square Library, Basement",
-    "neighborhood": "East Village",
+    "venue": "Countee Cullen Library, Mezzanine",
+    "neighborhood": "Harlem",
     "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/21/game-day-grownups",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/19/person-microsoft-excel-beginners-part-2-2",
     "image_url": "",
+    "price_label": "Online registration",
     "currency": "USD",
-    "fit_reason": "A relaxed weekend games-and-puzzles afternoon for adults downtown.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
+    "fit_reason": "A spreadsheet-skills class right in Harlem - useful groundwork for data and finance work.",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
-        "source_key": "nypl-tompkins-square-game-day-grownups-2026-11-21",
-        "starts_at": "2026-11-21T14:00:00-05:00",
-        "ends_at": "2026-11-21T16:00:00-05:00"
+        "source_key": "nypl-countee-cullen-excel-beginners-part-2-2026-11-19",
+        "starts_at": "2026-11-19T11:30:00-05:00",
+        "ends_at": "2026-11-19T12:30:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Adult Gaming at Jerome Park Library",
+    "description": "An afternoon of board games for adults in the Jerome Park Library community room - come play and meet new people.",
+    "category": "gaming",
+    "tags": [
+      "board games",
+      "games",
+      "library",
+      "Bronx"
+    ],
+    "venue": "Jerome Park Library, Community Room",
+    "neighborhood": "Kingsbridge Heights",
+    "borough": "Bronx",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/25/adult-gaming",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "An adults-only board-game afternoon at a library, the day before Thanksgiving.",
+    "verified_at": "2026-11-16T00:01:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-jerome-park-adult-gaming-2026-11-25",
+        "starts_at": "2026-11-25T13:00:00-05:00",
+        "ends_at": "2026-11-25T14:00:00-05:00"
       }
     ]
   },
@@ -281,7 +266,7 @@
     "price_max": 0,
     "currency": "USD",
     "fit_reason": "A free author talk on a speculative novel about technology, plus live music - fiction, sci-fi, and tech in one evening.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": true,
     "occurrences": [
       {
@@ -309,7 +294,7 @@
     "image_url": "",
     "currency": "USD",
     "fit_reason": "A daytime fiction book club on an acclaimed recent literary novel.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
@@ -339,7 +324,7 @@
     "price_label": "Online registration",
     "currency": "USD",
     "fit_reason": "A spoiler-heavy fiction-in-translation club at the Midtown flagship - a new country every month.",
-    "verified_at": "2026-11-09T00:04:00-05:00",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
@@ -367,7 +352,7 @@
     "image_url": "",
     "currency": "USD",
     "fit_reason": "A monthly fiction book club reading one of the most talked-about recent literary novels.",
-    "verified_at": "2026-11-02T00:03:00-05:00",
+    "verified_at": "2026-11-16T00:01:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
