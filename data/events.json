@@ -24,11 +24,6 @@
     "top_pick": true,
     "occurrences": [
       {
-        "source_key": "harlem-run-monday-night-2026-11-16",
-        "starts_at": "2026-11-16T18:45:00-05:00",
-        "ends_at": "2026-11-16T20:30:00-05:00"
-      },
-      {
         "source_key": "harlem-run-monday-night-2026-11-23",
         "starts_at": "2026-11-23T18:45:00-05:00",
         "ends_at": "2026-11-23T20:30:00-05:00"
@@ -71,16 +66,6 @@
     "top_pick": false,
     "occurrences": [
       {
-        "source_key": "fort-tryon-forest-fitness-2026-11-17",
-        "starts_at": "2026-11-17T07:30:00-05:00",
-        "ends_at": "2026-11-17T08:30:00-05:00"
-      },
-      {
-        "source_key": "fort-tryon-forest-fitness-2026-11-19",
-        "starts_at": "2026-11-19T07:30:00-05:00",
-        "ends_at": "2026-11-19T08:30:00-05:00"
-      },
-      {
         "source_key": "fort-tryon-forest-fitness-2026-11-24",
         "starts_at": "2026-11-24T07:30:00-05:00",
         "ends_at": "2026-11-24T08:30:00-05:00"
@@ -94,243 +79,6 @@
         "source_key": "fort-tryon-forest-fitness-2026-12-03",
         "starts_at": "2026-12-03T07:30:00-05:00",
         "ends_at": "2026-12-03T08:30:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Adult Manga Club",
-    "description": "Washington Heights Library's club for adult manga readers, whether longtime fans or brand new to manga. This month the group talks about the manga members want to read or have already read. Adults 18+.",
-    "category": "comics",
-    "tags": [
-      "manga",
-      "comics",
-      "free",
-      "library",
-      "Washington Heights"
-    ],
-    "venue": "Washington Heights Library",
-    "neighborhood": "Washington Heights",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/16/adult-manga-club",
-    "image_url": "",
-    "currency": "USD",
-    "fit_reason": "An adults-only manga club a short trip uptown from Harlem - easy to drop into on a Monday.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-washington-heights-adult-manga-club-2026-11-16",
-        "starts_at": "2026-11-16T16:00:00-05:00",
-        "ends_at": "2026-11-16T17:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Adult Animanga Club (Book Swap Event)",
-    "description": "The Stavros Niarchos Foundation Library's bi-monthly club for anime and manga fans 18 and over: manga recommendations, open discussion, and screenings of old and new anime favorites. This session doubles as a book swap for new or gently used manga, manhwa, light novels, and danmei novels. In person in Room 303 on the 3rd floor.",
-    "category": "comics",
-    "tags": [
-      "manga",
-      "anime",
-      "book swap",
-      "free",
-      "library",
-      "Midtown"
-    ],
-    "venue": "Stavros Niarchos Foundation Library (SNFL), 3rd Floor, Room 303",
-    "neighborhood": "Midtown",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/18/adult-animanga-club-book-swap-event",
-    "image_url": "",
-    "price_label": "Online registration",
-    "currency": "USD",
-    "fit_reason": "An adults-only anime and manga club with screenings and a manga swap at the flagship Midtown library.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-snfl-adult-animanga-club-2026-11-18",
-        "starts_at": "2026-11-18T18:30:00-05:00",
-        "ends_at": "2026-11-18T19:30:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Sampling and Beatmaking with Ableton Live",
-    "description": "An in-person NYPL TechConnect class in the SNFL Mac Lab (Room 617): learn to make beats by sampling, chopping, and manipulating sounds with Ableton Live's Simpler sampler. Part of the studio40 media and production classes. Adults; online registration.",
-    "category": "tech",
-    "tags": [
-      "music production",
-      "Ableton",
-      "maker",
-      "TechConnect",
-      "free",
-      "library",
-      "Midtown"
-    ],
-    "venue": "Stavros Niarchos Foundation Library (SNFL), Pasculano Learning Center, Mac Lab (617)",
-    "neighborhood": "Midtown",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/21/person-sampling-and-beatmaking-ableton-live",
-    "image_url": "",
-    "price_label": "Online registration",
-    "currency": "USD",
-    "fit_reason": "A hands-on maker class on electronic music production software - tech and making in one Saturday session.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": true,
-    "occurrences": [
-      {
-        "source_key": "nypl-snfl-ableton-beatmaking-2026-11-21",
-        "starts_at": "2026-11-21T11:00:00-05:00",
-        "ends_at": "2026-11-21T13:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Microsoft Excel for Beginners (Part 2 of 2)",
-    "description": "An in-person TechConnect workshop at Countee Cullen Library covering spreadsheet basics in Microsoft Excel: navigating sheets, entering data, basic formulas, and formatting. Part two of a two-part series; attending part one is not required.",
-    "category": "tech",
-    "tags": [
-      "Excel",
-      "spreadsheets",
-      "TechConnect",
-      "free",
-      "library",
-      "Harlem"
-    ],
-    "venue": "Countee Cullen Library, Mezzanine",
-    "neighborhood": "Harlem",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/19/person-microsoft-excel-beginners-part-2-2",
-    "image_url": "",
-    "price_label": "Online registration",
-    "currency": "USD",
-    "fit_reason": "A spreadsheet-skills class right in Harlem - useful groundwork for data and finance work.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-countee-cullen-excel-beginners-part-2-2026-11-19",
-        "starts_at": "2026-11-19T11:30:00-05:00",
-        "ends_at": "2026-11-19T12:30:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Adult Gaming at Jerome Park Library",
-    "description": "An afternoon of board games for adults in the Jerome Park Library community room - come play and meet new people.",
-    "category": "gaming",
-    "tags": [
-      "board games",
-      "games",
-      "library",
-      "Bronx"
-    ],
-    "venue": "Jerome Park Library, Community Room",
-    "neighborhood": "Kingsbridge Heights",
-    "borough": "Bronx",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/25/adult-gaming",
-    "image_url": "",
-    "currency": "USD",
-    "fit_reason": "An adults-only board-game afternoon at a library, the day before Thanksgiving.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-jerome-park-adult-gaming-2026-11-25",
-        "starts_at": "2026-11-25T13:00:00-05:00",
-        "ends_at": "2026-11-25T14:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Get Lit! November Book Club: Hernan Diaz with Musical Guest Tami Hart",
-    "description": "NYPL and WNYC's Get Lit! Book Club, hosted by Alison Stewart of WNYC's All of It. Alison talks with Hernan Diaz about his novel Ply, a far-future story about technology, selfhood, and a power-stealing orphan, followed by a musical performance from Tami Hart. Free; in-person and livestream tickets.",
-    "category": "books",
-    "tags": [
-      "free",
-      "books",
-      "fiction",
-      "author talk",
-      "live music",
-      "library",
-      "Midtown"
-    ],
-    "venue": "Stavros Niarchos Foundation Library (SNFL), Event Center",
-    "neighborhood": "Midtown",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/17/get-lit-november-book-club-hernan-diaz-musical-guest-tami-hart",
-    "image_url": "",
-    "price_label": "Free; ticketed registration",
-    "price_min": 0,
-    "price_max": 0,
-    "currency": "USD",
-    "fit_reason": "A free author talk on a speculative novel about technology, plus live music - fiction, sci-fi, and tech in one evening.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": true,
-    "occurrences": [
-      {
-        "source_key": "nypl-get-lit-hernan-diaz-2026-11-17",
-        "starts_at": "2026-11-17T18:00:00-05:00",
-        "ends_at": "2026-11-17T19:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Adult Book Club: North Woods",
-    "description": "Seward Park Library's adult book club discussing Daniel Mason's novel North Woods. Copies can be checked out at the main circulation desk.",
-    "category": "books",
-    "tags": [
-      "book club",
-      "books",
-      "fiction",
-      "library",
-      "Lower East Side"
-    ],
-    "venue": "Seward Park Library",
-    "neighborhood": "Lower East Side",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/19/adult-book-club",
-    "image_url": "",
-    "currency": "USD",
-    "fit_reason": "A daytime fiction book club on an acclaimed recent literary novel.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-seward-park-adult-book-club-2026-11-19",
-        "starts_at": "2026-11-19T14:00:00-05:00",
-        "ends_at": "2026-11-19T15:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Read Around the World! A-Z Book Club: C is for the Congo",
-    "description": "An SNFL book club that reads a fiction book set in a new country each month, favoring books in translation by authors from that country. November's pick is Alain Mabanckou's Dealing With the Dead, translated from French by Helen Stevenson. In person in Room 405; walk-ins welcome, priority to registrants.",
-    "category": "books",
-    "tags": [
-      "book club",
-      "books",
-      "fiction",
-      "translation",
-      "library",
-      "Midtown"
-    ],
-    "venue": "Stavros Niarchos Foundation Library (SNFL), 4th Floor, Room 405",
-    "neighborhood": "Midtown",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/11/20/read-around-world-z-book-club",
-    "image_url": "",
-    "price_label": "Online registration",
-    "currency": "USD",
-    "fit_reason": "A spoiler-heavy fiction-in-translation club at the Midtown flagship - a new country every month.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-snfl-read-around-the-world-congo-2026-11-20",
-        "starts_at": "2026-11-20T16:30:00-05:00",
-        "ends_at": "2026-11-20T17:30:00-05:00"
       }
     ]
   },
@@ -352,13 +100,298 @@
     "image_url": "",
     "currency": "USD",
     "fit_reason": "A monthly fiction book club reading one of the most talked-about recent literary novels.",
-    "verified_at": "2026-11-16T00:01:00-05:00",
+    "verified_at": "2026-11-23T00:03:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
         "source_key": "nypl-morrisania-early-readers-martyr-2026-11-24",
-        "starts_at": "2026-11-24T17:00:00-05:00",
-        "ends_at": "2026-11-24T18:00:00-05:00"
+        "starts_at": "2026-11-24T11:00:00-05:00",
+        "ends_at": "2026-11-24T12:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Adult Gaming at Jerome Park Library",
+    "description": "An afternoon of board games for adults in the Jerome Park Library community room - come play and meet new people.",
+    "category": "gaming",
+    "tags": [
+      "board games",
+      "games",
+      "library",
+      "Bronx"
+    ],
+    "venue": "Jerome Park Library, Community Room",
+    "neighborhood": "Kingsbridge Heights",
+    "borough": "Bronx",
+    "official_url": "https://www.nypl.org/events/programs/2026/11/25/adult-gaming",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "An adults-only board-game afternoon at a library, the day before Thanksgiving.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-jerome-park-adult-gaming-2026-11-25",
+        "starts_at": "2026-11-25T13:00:00-05:00",
+        "ends_at": "2026-11-25T14:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Adult Gaming at Jerome Park Library (December)",
+    "description": "Another adults-only board-game session in the Jerome Park Library community room - come play and meet new people.",
+    "category": "gaming",
+    "tags": [
+      "board games",
+      "games",
+      "library",
+      "Bronx"
+    ],
+    "venue": "Jerome Park Library, Community Room",
+    "neighborhood": "Kingsbridge Heights",
+    "borough": "Bronx",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/03/adult-gaming",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "An after-work board-game hour for adults, keeping the gaming slot filled into December.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-jerome-park-adult-gaming-2026-12-03",
+        "starts_at": "2026-12-03T17:00:00-05:00",
+        "ends_at": "2026-12-03T18:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Top Shelf: 2026 Fiction All-Stars",
+    "description": "NYPL's end-of-year literary wrap party: Isaac Fitzgerald moderates a panel with Valeria Luiselli, Douglas Stuart, and Vincent Yu on their recent fiction, followed by a meet-and-greet and book signing. The first 75 attendees get a free book by one of the featured authors.",
+    "category": "books",
+    "tags": [
+      "free",
+      "books",
+      "fiction",
+      "author talk",
+      "library",
+      "Midtown"
+    ],
+    "venue": "Stavros Niarchos Foundation Library (SNFL)",
+    "neighborhood": "Midtown",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/03/top-shelf-2026-fiction-all-stars",
+    "image_url": "",
+    "price_label": "Free; ticketed registration",
+    "price_min": 0,
+    "price_max": 0,
+    "currency": "USD",
+    "fit_reason": "A free author panel with three of the year's big fiction names, plus a free book for early arrivals.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": true,
+    "occurrences": [
+      {
+        "source_key": "nypl-snfl-top-shelf-fiction-all-stars-2026-12-03",
+        "starts_at": "2026-12-03T18:30:00-05:00",
+        "ends_at": "2026-12-03T20:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Microsoft Excel for Beginners (Part 2 of 2) - December",
+    "description": "An in-person workshop at Countee Cullen Library covering spreadsheet basics in Microsoft Excel: navigating sheets, entering data, basic formulas, and formatting. Part two of a two-part series; attending part one is not required.",
+    "category": "tech",
+    "tags": [
+      "Excel",
+      "spreadsheets",
+      "TechConnect",
+      "free",
+      "library",
+      "Harlem"
+    ],
+    "venue": "Countee Cullen Library, Mezzanine",
+    "neighborhood": "Harlem",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/09/person-microsoft-excel-beginners-part-2-2",
+    "image_url": "",
+    "price_label": "Online registration",
+    "currency": "USD",
+    "fit_reason": "A spreadsheet-skills class right in Harlem - useful groundwork for data and finance work.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-countee-cullen-excel-beginners-part-2-2026-12-09",
+        "starts_at": "2026-12-09T11:30:00-05:00",
+        "ends_at": "2026-12-09T12:30:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Foundations of AI & Responsible Use",
+    "description": "An in-person, beginner-friendly class in the St. George Library Center TechConnect Lab on how artificial intelligence works: core concepts, practical applications, ethical considerations, and best practices for safe daily use.",
+    "category": "tech",
+    "tags": [
+      "AI",
+      "TechConnect",
+      "library",
+      "Staten Island"
+    ],
+    "venue": "St. George Library Center, TechConnect Lab",
+    "neighborhood": "St. George",
+    "borough": "Staten Island",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/09/person-foundations-ai-responsible-use",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "An intro AI class at a library tech lab - a far trip, but squarely on his AI interest.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-st-george-foundations-ai-2026-12-09",
+        "starts_at": "2026-12-09T16:00:00-05:00",
+        "ends_at": "2026-12-09T17:30:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Building an AI Chief of Staff for Small Business",
+    "description": "A hands-on hybrid workshop at the Thomas Yoseloff Business Center (Room 504, SNFL) or online: Dr. Cecilia Dones shows how to set up a free AI tool (Claude or ChatGPT) as a personal chief of staff, with routines for weekly planning, follow-ups and meeting prep, guidance on what never to share with AI tools, and printed templates to take home.",
+    "category": "tech",
+    "tags": [
+      "AI",
+      "productivity",
+      "small business",
+      "workshop",
+      "library",
+      "Midtown"
+    ],
+    "venue": "Stavros Niarchos Foundation Library (SNFL), Thomas Yoseloff Business Center, Room 504",
+    "neighborhood": "Midtown",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/11/building-ai-chief-staff-small-business",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "A practical, hands-on session on putting AI assistants to work - right on his AI-skills track.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": true,
+    "occurrences": [
+      {
+        "source_key": "nypl-snfl-ai-chief-of-staff-2026-12-11",
+        "starts_at": "2026-12-11T12:00:00-05:00",
+        "ends_at": "2026-12-11T13:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Tremont Comic Book Club: Akira",
+    "description": "Tremont Library's adult graphic novel club reads Katsuhiro Otomo's cyberpunk manga Akira: Volume 1, discussing its art, cinematic storytelling, and legacy. In the Community Room; register in advance.",
+    "category": "comics",
+    "tags": [
+      "manga",
+      "comics",
+      "graphic novels",
+      "sci-fi",
+      "library",
+      "Bronx"
+    ],
+    "venue": "Tremont Library, Community Room",
+    "neighborhood": "Tremont",
+    "borough": "Bronx",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/11/tremont-comic-book-club-akira",
+    "image_url": "",
+    "price_label": "Online registration",
+    "currency": "USD",
+    "fit_reason": "An adult club on a landmark cyberpunk manga - comics, manga, and sci-fi in one sitting.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-tremont-comic-book-club-akira-2026-12-11",
+        "starts_at": "2026-12-11T15:30:00-05:00",
+        "ends_at": "2026-12-11T17:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Literary Lovers Open Book Club: Winter Reads",
+    "description": "Parkchester Library's open book club for adults 18+: reading sprints and book discussions, all genres welcome. Bring your own book or pick one from the collection.",
+    "category": "books",
+    "tags": [
+      "book club",
+      "books",
+      "library",
+      "Bronx"
+    ],
+    "venue": "Parkchester Library",
+    "neighborhood": "Parkchester",
+    "borough": "Bronx",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/10/literary-lovers-open-book-club-winter-reads",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "A no-homework book club - bring whatever you're reading and meet other readers.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-parkchester-literary-lovers-2026-12-10",
+        "starts_at": "2026-12-10T17:00:00-05:00",
+        "ends_at": "2026-12-10T18:30:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Read Anything Book Discussion",
+    "description": "An open-ended book discussion at the 125th Street Library: talk about whatever you're reading - ebook, audiobook, newspaper, or magazine - or come get a recommendation. Registration recommended but not required.",
+    "category": "books",
+    "tags": [
+      "book club",
+      "books",
+      "library",
+      "Harlem"
+    ],
+    "venue": "125th Street Library, Community Room",
+    "neighborhood": "Harlem",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/14/read-anything-book-discussion",
+    "image_url": "",
+    "price_label": "Online registration",
+    "currency": "USD",
+    "fit_reason": "A low-commitment book chat on 125th Street - about as close to home as it gets.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-125th-street-read-anything-2026-12-14",
+        "starts_at": "2026-12-14T17:00:00-05:00",
+        "ends_at": "2026-12-14T17:45:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Adult Book Club: North Woods (December)",
+    "description": "Seward Park Library's adult book club discussing Daniel Mason's novel North Woods. Copies can be checked out at the main circulation desk.",
+    "category": "books",
+    "tags": [
+      "book club",
+      "books",
+      "fiction",
+      "library",
+      "Lower East Side"
+    ],
+    "venue": "Seward Park Library",
+    "neighborhood": "Lower East Side",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/17/adult-book-club",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "A fiction book club on an acclaimed recent literary novel.",
+    "verified_at": "2026-11-23T00:03:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-seward-park-adult-book-club-2026-12-17",
+        "starts_at": "2026-12-17T16:00:00-05:00",
+        "ends_at": "2026-12-17T17:00:00-05:00"
       }
     ]
   }
