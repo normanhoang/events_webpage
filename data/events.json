@@ -20,14 +20,9 @@
     "price_max": 0,
     "currency": "USD",
     "fit_reason": "A free weekly group run in Harlem with pacers for every pace - a standing Monday-night habit that costs nothing.",
-    "verified_at": "2026-11-30T00:01:00-05:00",
+    "verified_at": "2026-12-07T00:02:00-05:00",
     "top_pick": true,
     "occurrences": [
-      {
-        "source_key": "harlem-run-monday-night-2026-11-30",
-        "starts_at": "2026-11-30T18:45:00-05:00",
-        "ends_at": "2026-11-30T20:30:00-05:00"
-      },
       {
         "source_key": "harlem-run-monday-night-2026-12-07",
         "starts_at": "2026-12-07T18:45:00-05:00",
@@ -51,104 +46,38 @@
     ]
   },
   {
-    "title": "Forest Fitness at Fort Tryon Park",
-    "description": "A free, year-round “Fitness at the Fort” exercise program meeting at the Heather Garden entrance on Tuesdays, Thursdays, and Saturdays. The class mixes staircase climbing, stretching and strengthening work, tree identification, and forest bathing, and is structured so all fitness levels are accommodated. Led by instructor Nancy Bruning.",
-    "category": "fitness",
+    "title": "Adult Manga Book Club",
+    "description": "A new manga club for adults 18+ at Washington Heights Library, open to longtime readers and first-timers alike. The first gatherings plan what the club will be and pick the next read. Led by an adult librarian who loves manga; no registration needed.",
+    "category": "comics",
     "tags": [
       "free",
-      "fitness",
-      "walking",
-      "outdoors",
-      "weekly",
+      "manga",
+      "comics",
+      "book club",
+      "library",
       "Washington Heights"
     ],
-    "venue": "Margaret Corbin Circle, Fort Tryon Park",
+    "venue": "Washington Heights Library",
     "neighborhood": "Washington Heights",
     "borough": "Manhattan",
-    "official_url": "https://www.nycgovparks.org/events/2026/09/29/forest-fitness",
-    "image_url": "https://www.nycgovparks.org/common_images/events/6a6bbbb6c990d.png",
-    "price_label": "Free",
-    "price_min": 0,
-    "price_max": 0,
-    "currency": "USD",
-    "fit_reason": "A free recurring outdoor fitness class in Manhattan with stairs, walking, and stretching for all levels.",
-    "verified_at": "2026-11-30T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "fort-tryon-forest-fitness-2026-12-01",
-        "starts_at": "2026-12-01T07:30:00-05:00",
-        "ends_at": "2026-12-01T08:30:00-05:00"
-      },
-      {
-        "source_key": "fort-tryon-forest-fitness-2026-12-03",
-        "starts_at": "2026-12-03T07:30:00-05:00",
-        "ends_at": "2026-12-03T08:30:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Adult Gaming at Jerome Park Library (December)",
-    "description": "Another adults-only board-game session in the Jerome Park Library community room - come play and meet new people.",
-    "category": "gaming",
-    "tags": [
-      "board games",
-      "games",
-      "library",
-      "Bronx"
-    ],
-    "venue": "Jerome Park Library, Community Room",
-    "neighborhood": "Kingsbridge Heights",
-    "borough": "Bronx",
-    "official_url": "https://www.nypl.org/events/programs/2026/12/03/adult-gaming",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/07/adult-manga-book-club",
     "image_url": "",
+    "price_label": "No registration necessary",
     "currency": "USD",
-    "fit_reason": "An after-work board-game hour for adults, keeping the gaming slot filled into December.",
-    "verified_at": "2026-11-30T00:01:00-05:00",
-    "top_pick": false,
-    "occurrences": [
-      {
-        "source_key": "nypl-jerome-park-adult-gaming-2026-12-03",
-        "starts_at": "2026-12-03T17:00:00-05:00",
-        "ends_at": "2026-12-03T18:00:00-05:00"
-      }
-    ]
-  },
-  {
-    "title": "Top Shelf: 2026 Fiction All-Stars",
-    "description": "NYPL's end-of-year literary wrap party: Isaac Fitzgerald moderates a panel with Valeria Luiselli, Douglas Stuart, and Vincent Yu on their recent fiction, followed by a meet-and-greet and book signing. The first 75 attendees get a free book by one of the featured authors.",
-    "category": "books",
-    "tags": [
-      "free",
-      "books",
-      "fiction",
-      "author talk",
-      "library",
-      "Midtown"
-    ],
-    "venue": "Stavros Niarchos Foundation Library (SNFL)",
-    "neighborhood": "Midtown",
-    "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/12/03/top-shelf-2026-fiction-all-stars",
-    "image_url": "",
-    "price_label": "Free; ticketed registration",
-    "price_min": 0,
-    "price_max": 0,
-    "currency": "USD",
-    "fit_reason": "A free author panel with three of the year's big fiction names, plus a free book for early arrivals.",
-    "verified_at": "2026-11-30T00:01:00-05:00",
+    "fit_reason": "A brand-new adult manga club a short hop uptown - get in on the ground floor and help pick the reads.",
+    "verified_at": "2026-12-07T00:02:00-05:00",
     "top_pick": true,
     "occurrences": [
       {
-        "source_key": "nypl-snfl-top-shelf-fiction-all-stars-2026-12-03",
-        "starts_at": "2026-12-03T18:30:00-05:00",
-        "ends_at": "2026-12-03T20:00:00-05:00"
+        "source_key": "nypl-washington-heights-adult-manga-club-2026-12-07",
+        "starts_at": "2026-12-07T16:00:00-05:00",
+        "ends_at": "2026-12-07T17:00:00-05:00"
       }
     ]
   },
   {
-    "title": "Microsoft Excel for Beginners (Part 2 of 2) - December",
-    "description": "An in-person workshop at Countee Cullen Library covering spreadsheet basics in Microsoft Excel: navigating sheets, entering data, basic formulas, and formatting. Part two of a two-part series; attending part one is not required.",
+    "title": "Microsoft Excel for Beginners (Part 1 of 2) - December",
+    "description": "An in-person workshop at Countee Cullen Library covering spreadsheet basics in Microsoft Excel: navigating sheets, entering data, basic formulas, and formatting. Part one of a two-part workshop.",
     "category": "tech",
     "tags": [
       "Excel",
@@ -161,16 +90,16 @@
     "venue": "Countee Cullen Library, Mezzanine",
     "neighborhood": "Harlem",
     "borough": "Manhattan",
-    "official_url": "https://www.nypl.org/events/programs/2026/12/09/person-microsoft-excel-beginners-part-2-2",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/09/person-microsoft-excel-beginners-part-1-2",
     "image_url": "",
     "price_label": "Online registration",
     "currency": "USD",
     "fit_reason": "A spreadsheet-skills class right in Harlem - useful groundwork for data and finance work.",
-    "verified_at": "2026-11-23T00:03:00-05:00",
+    "verified_at": "2026-12-07T00:02:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
-        "source_key": "nypl-countee-cullen-excel-beginners-part-2-2026-12-09",
+        "source_key": "nypl-countee-cullen-excel-beginners-part-1-2026-12-09",
         "starts_at": "2026-12-09T11:30:00-05:00",
         "ends_at": "2026-12-09T12:30:00-05:00"
       }
@@ -193,7 +122,7 @@
     "image_url": "",
     "currency": "USD",
     "fit_reason": "An intro AI class at a library tech lab - a far trip, but squarely on his AI interest.",
-    "verified_at": "2026-11-23T00:03:00-05:00",
+    "verified_at": "2026-12-07T00:02:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
@@ -222,7 +151,7 @@
     "image_url": "",
     "currency": "USD",
     "fit_reason": "A practical, hands-on session on putting AI assistants to work - right on his AI-skills track.",
-    "verified_at": "2026-11-23T00:03:00-05:00",
+    "verified_at": "2026-12-07T00:02:00-05:00",
     "top_pick": true,
     "occurrences": [
       {
@@ -252,7 +181,7 @@
     "price_label": "Online registration",
     "currency": "USD",
     "fit_reason": "An adult club on a landmark cyberpunk manga - comics, manga, and sci-fi in one sitting.",
-    "verified_at": "2026-11-30T00:01:00-05:00",
+    "verified_at": "2026-12-07T00:02:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
@@ -279,7 +208,7 @@
     "image_url": "",
     "currency": "USD",
     "fit_reason": "A no-homework book club - bring whatever you're reading and meet other readers.",
-    "verified_at": "2026-11-23T00:03:00-05:00",
+    "verified_at": "2026-12-07T00:02:00-05:00",
     "top_pick": false,
     "occurrences": [
       {
@@ -342,6 +271,62 @@
         "source_key": "nypl-seward-park-adult-book-club-2026-12-17",
         "starts_at": "2026-12-17T16:00:00-05:00",
         "ends_at": "2026-12-17T17:00:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Classics Book Club: The Color Purple",
+    "description": "Harlem Library's monthly classics book club, reading one classic per month. December's book is Alice Walker's The Color Purple; a limited number of copies can be borrowed from the branch. Read ahead unless you're fine with spoilers.",
+    "category": "books",
+    "tags": [
+      "book club",
+      "books",
+      "fiction",
+      "classics",
+      "library",
+      "Harlem"
+    ],
+    "venue": "Harlem Library",
+    "neighborhood": "Harlem",
+    "borough": "Manhattan",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/21/classics-book-club",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "A monthly classics club at the Harlem Library, this month on The Color Purple.",
+    "verified_at": "2026-12-07T00:02:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-harlem-classics-book-club-2026-12-21",
+        "starts_at": "2026-12-21T17:30:00-05:00",
+        "ends_at": "2026-12-21T18:30:00-05:00"
+      }
+    ]
+  },
+  {
+    "title": "Gaming Saturdays: Chess",
+    "description": "Grand Concourse Library's monthly adult gaming session, this time chess. Instruction covers how each piece moves and how the game is played, with boards and pieces ready for players who already know it. Everything is provided, and gaming books are available to check out.",
+    "category": "gaming",
+    "tags": [
+      "chess",
+      "games",
+      "library",
+      "Bronx"
+    ],
+    "venue": "Grand Concourse Library",
+    "neighborhood": "Concourse",
+    "borough": "Bronx",
+    "official_url": "https://www.nypl.org/events/programs/2026/12/26/gaming-saturdays-chess",
+    "image_url": "",
+    "currency": "USD",
+    "fit_reason": "An adult game afternoon with chess lessons included - keeps the gaming slot filled through the holidays.",
+    "verified_at": "2026-12-07T00:02:00-05:00",
+    "top_pick": false,
+    "occurrences": [
+      {
+        "source_key": "nypl-grand-concourse-gaming-saturdays-chess-2026-12-26",
+        "starts_at": "2026-12-26T13:00:00-05:00",
+        "ends_at": "2026-12-26T14:00:00-05:00"
       }
     ]
   }
